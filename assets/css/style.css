@@ -1,0 +1,412 @@
+@charset "UTF-8";
+/* ===========================
+common
+===============================*/
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: 
+        "Shippori Mincho B1","Lexend Giga",sans-serif;
+    color:#000;
+    background-color: #FFF;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1440px;
+    margin-inline: auto;
+}
+
+img {
+    max-width:100%;
+    height: auto;
+}
+
+/* ===========================
+header
+===============================*/
+.header {
+    padding: 25px 11.8% 30px;
+}
+
+.header__topic,
+.nav__topic {
+    color: #000;
+    font-family: "Lexend Giga";
+    font-size: 1.2rem;
+}
+
+/* .navの初期表示 */
+.nav {
+    background: rgba(0, 0, 0, 0.8);
+    width: 100%;
+    height: 100vh;
+    padding: 25px 11.8%;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 100;
+    transform: translateX(-100%);
+    transition: transform 0.4s;
+}
+
+.nav__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav__list {
+    margin-top: 55px;
+}
+
+.nav__item {
+    color: #FFF;
+    font-family: "Lexend Giga";
+    font-size: 1.4rem;
+    line-height: 1;
+    margin-top: 14px;
+}
+
+/* .nav.active表示 */
+.nav.active {
+    transform: translateX(0);
+}
+
+.header__btn {
+    display: block;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    position: absolute;
+    top: 25px;
+    right: 11.8%;
+}
+
+/* .header pc */
+@media screen and (min-width:769px) {
+    .header {
+        max-width: 1200px;
+        margin: 28px auto 27px;
+        padding: 20px 45px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+    }
+
+    .header__topic {
+        font-size: 2rem;
+        line-height: 1;
+    }
+
+    .nav {
+        background: transparent;
+        width: auto;
+        height: auto;
+        padding: 0;
+        position: static;
+        transform: translate(0);
+    }
+
+    .nav__list {
+        margin-top: 0;
+        display: flex;
+    }
+
+    .nav__item {
+        margin-top: 0;
+        font-size: 1.4rem;
+        line-height: 1;
+        color: #000;
+        margin-left: 30px;
+    }
+
+    .nav__header {
+        display: none;
+    }
+
+    .header__btn {
+        display: none;
+    }
+
+}/* pc 769px */
+
+/* ===========================
+main
+===============================*/
+/* article header */
+.mainImg .mainImg__pc {
+    display: none;
+}
+
+.mainTopics {
+    padding: 80px 13.6% 0;
+}
+
+.mainTopics__name { 
+    color: #000;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 2;
+    margin-top: 40px;
+}
+
+.mainTopics__list {
+    height: 310px;
+    writing-mode: vertical-rl;
+}
+
+.section__topic {
+    font-family: "Lexend Giga";
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+    display: block;
+    margin:50px auto 0 ;
+    width:190px ;
+    height: 30px;
+    text-align: center;
+    border-bottom: solid 2px #000 ;
+}
+
+
+
+/* article header pc */
+@media screen and (min-width:769px) {
+    .mainImg .mainImg__pc {
+        display: block;
+        max-width: 100%;
+    }
+
+    .mainImg .mainImg__sp {
+        display: none;
+        max-width: 100%;
+    }
+
+    .mainTopics {
+        padding: 60px 0 0;
+        margin: 0 auto;
+    }
+
+    .mainTopics__txt {
+        margin-top: 50px;
+        display: flex;
+        justify-content: center;
+        gap: 80px;
+    }
+
+    .mainTopics__list {
+        writing-mode: vertical-rl;
+        font-size: 2rem;
+        font-family: "Arial", sans-serif;
+        background: white;
+    }
+
+    .bullet {
+        font-size: 40px;
+    }
+}/* pc 769px */
+
+@media (max-width: 768px) {
+    .mainTopics__txt {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 50px;
+    }
+
+    .mainTopics__list {
+        writing-mode: vertical-rl;
+        font-size: 1.6rem;
+        font-family: "Arial", sans-serif;
+        background: white;
+    }
+
+    .bullet {
+        font-size: 20px;
+    }
+}
+
+/* .Hobby */
+
+.section--hobby {
+    margin-top: 100px;
+}
+
+.hobby__item {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.hobby__item:first-of-type {
+    margin-top: 30px;
+}
+
+.hobby__content {
+    margin: 30px auto 0;
+}
+
+.hobby__name {
+    font-weight: 700;
+    font-size: 1.6rem;
+}
+
+.hobby__txt {
+    margin-top: 30px;
+    font-size: 1.4rem;
+}
+
+.pcBr {
+    display: none;
+}
+
+/* .Hobby pc */
+@media screen and (min-width:769px) {
+    .section--hobby {
+        padding: 50px 7.5% 0 4.3%;
+    }
+
+    .hobby__item {
+        display: flex;
+        align-items: flex-end;
+        height: 440px;
+        margin-top: 25px;
+    }
+
+    .hobby__img {
+        max-width: 620px;
+    }
+
+    .hobby__content {
+        text-align: left;
+        margin-left:40px ;
+        margin-bottom: 50px;
+    }
+
+    .hobby__txt .pcBr {
+        display: block;
+    }
+    .hobby__txt .spBr {
+        display: none;
+    }
+
+    .hobby__item:first-of-type {
+        margin-top: 121px;
+    }
+    
+}/* pc 769px */
+
+/* .profile */
+
+.section__topic {
+    margin-top: 100px;
+}
+
+.profile {
+    text-align: center;
+}
+
+.profile__txt--name {
+    margin-top: 30px;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.profile__txt--intro {
+    margin-top: 30px;
+}
+
+.profile__txt--job {
+    margin-top: 30px;
+}
+
+.profile__txt--design {
+    margin-top: 30px;
+}
+
+.spBr {
+    display: block;
+}
+
+.qualification {
+    display: flex;
+    margin-top: 63px;
+    justify-content: center;
+}
+
+.qualification__li span {
+    margin-right:12px ;
+}
+
+/* .profile pc */
+@media screen and (min-width:769px) {
+    .section__topic {
+        margin-top: 120px;
+    }
+
+    .profile__txt--name {
+        margin-top: 50px;
+        font-size: 1.8rem;
+        font-weight: 700;
+    }
+
+    .profile__pc {
+        display: flex;
+        justify-content: center;
+        gap: 0 100px;
+    }
+
+}/* pc 769px */
+
+@media (max-width: 768px) {
+    .profile__txt--intro {display: none;}
+}
+
+/* .Contact */
+
+.contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:0 20px;
+    margin-top: 30px;
+    background-color: #D9D9D9;
+}
+
+.face {
+    width: 240px;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* .Contact pc */
+@media screen and (min-width:769px) {
+     .face {
+        width: 379px;
+        height: 314px;
+        object-fit: contain;
+    }
+
+}/* pc 769px */
+
+/* .footer */
+
+.copy {
+    margin: 30px 0;
+    text-align: center;
+}
+
+.copy small {
+    font-size: 1rem;
+}
+
+/* .footer pc */
+@media screen and (min-width:769px) {
+    .copy {
+        margin-top: 50px 0 45px;
+    }
+}/* pc 769px */
